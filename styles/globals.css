@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@import 'remixicon/fonts/remixicon.css';
+
+
+.default_btn{
+    background-color: #004745;
+    color: #fff;
+    padding: 10px 20px;
+    min-width: 50px;
+    border-radius: 10px;
+}

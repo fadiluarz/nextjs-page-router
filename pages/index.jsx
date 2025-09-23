@@ -5,7 +5,7 @@ import BrandBannerCarousel from "@/components/BrandBannerCarousel";
 import Products from "@/pages/products/index";
 import ProductCarousel from "@/components/ProductCarousel";
 export default function page() {
-  return (git remote add origin https://git.upcode.in/upcode/fadilulla-mk.git
+  return (
     <div className="lg:px-10">
       <HeroSlider />
       <Category />
